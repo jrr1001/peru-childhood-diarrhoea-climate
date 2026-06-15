@@ -76,6 +76,6 @@ Analytic denominator 265,896 children; 32,363 diarrhoea cases; pooled prevalence
 2009–2024 (temporal analyses extend to 2005–2024).
 
 ## Citation & license
-Please cite the accompanying manuscript (*The Lancet Regional Health – Americas*, in submission).
+Please cite the accompanying manuscript (in submission).
 Released under the **MIT License** (see `LICENSE`). Derived data are shared for reproducibility; the
 underlying ENDES microdata remain governed by INEI's terms of use.
